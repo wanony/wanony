@@ -1,17 +1,11 @@
-# 👋 
+# wanony
 
-<!--
-**wanony/wanony** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+I'm a software developer who enjoys working with AI agents. I build guardrails and tests to help ship secure, reliable software.
 
-I’m currently working as:
-- Full Stack Software Developer, using .NET & React with occasional Mobile dev works.
-- iOS Developer (Part Time), focusing on privacy-first local AI integration on iOS for medical applications.
+I also explore local models and on-device AI, including on iPhones.
 
-Current Projects:
-- [Rollout TCG](https://github.com/wanony/rollout-tcg) (name inspired by Phanpy) a toy project (at the moment) inspired by HoloDex
-- Some other closed source projects
+A couple of AI-assisted projects:
+- [Rollout TCG](https://github.com/wanony/rollout-tcg) — a small, completed collection and trading project.
+- [w-t3-theme](https://github.com/wanony/w-t3-theme) — a little seasonal theme for T3 Code.
 
-Current Interests:
-- Local AI & self hosting
-- AI Skills development
+[Portfolio](https://portfolio.wanony.dev/) · [X](https://x.com/wanony_)
